@@ -5,7 +5,7 @@ Track job applications, deadlines, and submission history on iPhone and iPad.
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/job-hunter-note.git
+git clone https://github.com/34dipity/job-hunter-note.git
 cd job-hunter-note
 ```
 
